@@ -45,3 +45,37 @@ hcloud configure set --connect-timeout=60 --read-timeout=120 --retry-count=3
 ```
 
 ## Now checking if it's working 
+```batch
+# Download some missing metadata
+hcloud meta download
+
+# Now you can check all services
+hcloud
+```
+Here's a list of some services available 
+
+|           |                  |                     |                     |              |
+|-----------|------------------|---------------------|---------------------|--------------|
+|    AAD    |        CSS       |         DSC         | IdentityCenterStore |     ROMA     |
+|    AOM    |        CTS       |         DWS         |        Image        |   RabbitMQ   |
+|    AOS    |    CloudBuild    |    DataArtsStudio   |        IoTDA        |   RocketMQ   |
+|    APIG   |     CloudRTC     |         ECS         |        IoTDM        |      SCM     |
+|     AS    |     CloudTest    |         EIP         |         KMS         |   SFSTurbo   |
+| Anti-DDoS | CodeArtsArtifact |         ELB         |         KPS         |      SIS     |
+|    BMS    |   CodeArtsBuild  |         EPS         |        Kafka        |      SMN     |
+|  BSSINTL  |   CodeArtsCheck  |          ER         |         LTS         |      SMS     |
+|    CBH    |  CodeArtsDeploy  |         EVS         |         Live        |      STS     |
+|    CBR    | CodeArtsPipeline |       EdgeSec       |         MPC         |      SWR     |
+|    CBS    |     CodeCheck    |         FRS         |         MRS         |   SecMaster  |
+|     CC    |      CodeHub     |    FunctionGraph    |       Meeting       | ServiceStage |
+|    CCE    |      Config      |          GA         |      ModelArts      |      TMS     |
+|    CCI    |        DAS       |         GES         |      Moderation     |      UGO     |
+|    CCM    |       DBSS       |       GaussDB       |         NAT         |      VOD     |
+|    CDM    |        DC        |   GaussDBforNoSQL   |         OCR         |      VPC     |
+|    CDN    |        DCS       | GaussDBforopenGauss |         OMS         |     VPCEP    |
+|    CES    |        DDM       |         HSS         |    Organizations    |      VPN     |
+|    CFW    |        DDS       |         IAM         |      ProjectMan     |      WAF     |
+|    COC    |        DIS       |         IMS         |         RAM         |   Workspace  |
+|    CPTS   |        DLI       |    IdentityCenter   |         RDS         |              |
+|    CSE    |        DNS       |  IdentityCenterOIDC |         RGC         |              |
+|    CSMS   |        DRS       |  IdentityCenterSCIM |         RMS         |              |
